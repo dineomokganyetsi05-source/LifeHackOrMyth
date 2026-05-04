@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+     android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/cardview_shadow_end_color">
+
+    <TextView
+        android:id="@+id/questionText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="QUESTION"
+        android:textSize="20dp"
+        android:textStyle="italic"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"
+        android:textColor="@color/material_dynamic_primary0"/>
+
+    <Button
+        android:id="@+id/hackButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LIFE HACK "
+        android:backgroundTint="@color/cardview_dark_background"
+        android:textColor="pink"
+        android:textAllCaps="false"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/mythButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="myth "
+        android:backgroundTint="@color/cardview_dark_background"
+        android:textColor="pink"
+        android:textAllCaps="false"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/mythButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="myth "
+        android:backgroundTint="@color/cardview_dark_background"
+        android:textColor="pink"
+        android:textAllCaps="false"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/feedBackText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="NEXT"
+        android:textSize="20dp"
+        android:textStyle="italic"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"
+        android:textColor="yellow"/>
+
+    <Button
+        android:id="@+id/nextButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="NEXT"
+        android:backgroundTint="@color/material_dynamic_neutral_variant60"
+        android:textColor="@color/purple_200"
+        android:textAllCaps="false"
+        android:padding="14dp" />
